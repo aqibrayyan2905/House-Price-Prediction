@@ -2,9 +2,7 @@
 
 ## 🚀 Live Demo
 
-[Click here to try the House Price Prediction App]([https://house-price-prediction-zg6kpzqnkdq2zoh45gvng9.streamlit.app/](https://house-price-prediction-zg6kpzqnkdq2zoh45gvng9.streamlit.app/))
-
-
+[Click here to try the House Price Prediction App](https://house-price-prediction-zg6kpzqnkdq2zoh45gvng9.streamlit.app/)
 
 
 ## 📌 1. Introduction
