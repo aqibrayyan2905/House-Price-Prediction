@@ -1,8 +1,7 @@
 # 🏠 House Price Prediction Using Regression Algorithms
 
-\<p align="center">   \*\*A Machine Learning Project Using Python and Linear Regression\*\* \</p>
 
----
+
 
 ## 📌 1. Introduction
 
